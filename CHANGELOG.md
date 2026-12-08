@@ -1,3 +1,15 @@
+## 0.14.13 (December 8, 2026)
+
+LAYERS:
+```
+arn:aws:lambda:<AWS_REGION>:634166935893:layer:vault-lambda-extension:28
+arn:aws:lambda:<AWS_REGION>:634166935893:layer:vault-lambda-extension-arm64:16
+```
+
+IMPROVEMENTS:
+
+* No pull requests have been merged since the last release prep for 0.14.13.
+
 ## 0.15.1 (November 10, 2026)
 
 LAYERS:
