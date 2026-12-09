@@ -1,3 +1,26 @@
+## 0.14.14 (December 9, 2026)
+
+LAYERS:
+```
+arn:aws:lambda:<AWS_REGION>:634166935893:layer:vault-lambda-extension:28
+arn:aws:lambda:<AWS_REGION>:634166935893:layer:vault-lambda-extension-arm64:16
+```
+
+DEPENDENCY UPDATES:
+
+<!-- release-prep changes: start -->
+* Bump actions/setup-go from b7ad1dad31e06c5925ef5d2fc7ad053ef454303e to d8cbb8045d7f43706b9177cceb36c1f91a6644d5
+* Bump hashicorp/actions-generate-metadata from 1 to 1.3.0
+* Build with Go v1.27.5 (from 1.27.3)
+* Bump github.com/aws/aws-sdk-go-v2 from 1.47.8 to 1.49.1
+* Bump github.com/aws/aws-sdk-go-v2/config from 1.33.17 to 1.33.28
+* Bump github.com/aws/aws-sdk-go-v2/credentials from 1.20.17 to 1.21.9
+* Bump github.com/aws/aws-sdk-go-v2/service/sts from 1.51.9 to 1.55.1
+* Bump github.com/aws/smithy-go from 1.28.9 to 1.29.0
+* Bump golang from 1.27.3 to 1.27.5
+* Bump golang from 1.27.3-alpine to 1.27.5-alpine
+<!-- release-prep changes: end -->
+
 ## 0.15.1 (November 10, 2026)
 
 LAYERS:
